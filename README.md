@@ -1,3 +1,5 @@
+https://vmwiwerhq16ta55wr4lsapuxnbhzmnqc.ui.nabu.casa/auth/authorize?response_type=code&redirect_uri=https%3A%2F%2Fvmwiwerhq16ta55wr4lsapuxnbhzmnqc.ui.nabu.casa%2F%3Fauth_callback%3D1&client_id=https%3A%2F%2Fvmwiwerhq16ta55wr4lsapuxnbhzmnqc.ui.nabu.casa%2F&state=eyJoYXNzVXJsIjoiaHR0cHM6Ly92bXdpd2VyaHExNnRhNTV3cjRsc2FwdXhuYmh6bW5xYy51aS5uYWJ1LmNhc2EiLCJjbGllbnRJZCI6Imh0dHBzOi8vdm13aXdlcmhxMTZ0YTU1d3I0bHNhcHV4bmJoem1ucWMudWkubmFidS5jYXNhLyJ9
+
 # Welcome to your Lovable project
 
 ## Project info
